@@ -1,5 +1,6 @@
 """Test AI client retries transient errors and logs failed requests."""
 from unittest.mock import patch
+
 from apps.ai_engine.models import AIRequestLog
 
 

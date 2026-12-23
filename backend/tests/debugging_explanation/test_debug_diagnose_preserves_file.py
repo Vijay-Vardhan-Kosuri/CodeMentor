@@ -1,6 +1,7 @@
 """Test AI debugging diagnose creates pending session without modifying original file."""
 import json
 from unittest.mock import MagicMock, patch
+
 from apps.projects.models import Project, ProjectFile
 
 

@@ -1,6 +1,7 @@
 """Test valid ZIP project archive extraction."""
 import io
 import zipfile
+
 from django.core.files.uploadedfile import SimpleUploadedFile
 
 

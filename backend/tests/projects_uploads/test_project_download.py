@@ -1,6 +1,7 @@
 """Test downloading a project as a ZIP archive."""
 import io
 import zipfile
+
 from apps.projects.models import Project, ProjectFile
 
 

@@ -1,6 +1,7 @@
 """Test AI code review populates comments and maintainability score."""
 import json
 from unittest.mock import MagicMock, patch
+
 from apps.code_review.models import CodeReviewSubmission
 
 

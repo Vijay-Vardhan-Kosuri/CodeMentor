@@ -1,5 +1,6 @@
 """Test GitHub connection encrypts token at rest and never exposes it in API responses."""
 from unittest.mock import MagicMock, patch
+
 from apps.github_integration.models import GitHubConnection
 
 

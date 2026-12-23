@@ -1,5 +1,6 @@
 """Test MFA enforcement during login."""
 import pyotp
+
 from codementor.encryption import encrypt_secret
 
 

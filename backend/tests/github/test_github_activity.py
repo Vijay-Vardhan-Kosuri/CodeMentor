@@ -1,5 +1,6 @@
 """Test fetching repository commits and pull requests."""
 from unittest.mock import MagicMock, patch
+
 from apps.github_integration.models import GitHubConnection
 
 

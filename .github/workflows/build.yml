@@ -25,4 +25,4 @@ jobs:
           npm ci
           npm run build
       - name: Verify Docker Compose syntax
-        run: docker compose config -q
+        run: docker compose config > /dev/null

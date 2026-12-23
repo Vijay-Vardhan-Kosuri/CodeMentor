@@ -1,6 +1,7 @@
 """Test Zip-Slip path traversal entries in ZIP archives are safely skipped."""
 import io
 import zipfile
+
 from django.core.files.uploadedfile import SimpleUploadedFile
 
 

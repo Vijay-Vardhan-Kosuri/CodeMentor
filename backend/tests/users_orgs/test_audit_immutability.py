@@ -1,6 +1,7 @@
 """Test immutable AuditLog rejects updates and deletions."""
 import pytest
 from django.core.exceptions import PermissionDenied
+
 from apps.audit_logs.services import log_audit_event
 
 

@@ -2,6 +2,7 @@
 import pytest
 from django.contrib.auth import get_user_model
 from rest_framework.test import APIClient
+
 from apps.ai_engine.seed import seed_prompt_templates
 from apps.ai_providers.models import AIProviderConfig
 from apps.permissions.seed import seed_roles_and_permissions

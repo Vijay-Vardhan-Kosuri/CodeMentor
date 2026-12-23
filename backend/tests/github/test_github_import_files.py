@@ -1,6 +1,7 @@
 """Test importing selected GitHub files into a CodeMentor Project."""
 import base64
 from unittest.mock import MagicMock, patch
+
 from apps.github_integration.models import GitHubConnection
 from apps.projects.models import Project
 

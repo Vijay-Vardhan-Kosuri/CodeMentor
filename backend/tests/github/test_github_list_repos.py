@@ -1,5 +1,6 @@
 """Test listing accessible GitHub repositories."""
 from unittest.mock import MagicMock, patch
+
 from apps.github_integration.models import GitHubConnection
 
 
