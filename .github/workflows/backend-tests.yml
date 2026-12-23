@@ -1,0 +1,38 @@
+name: Backend Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+      - name: Install backend dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Run Django system checks and migrations
+        env:
+          DB_ENGINE: sqlite
+        run: |
+          python manage.py check
+          python manage.py migrate
+          python manage.py seed_rbac
+      - name: Execute Pytest with coverage
+        env:
+          DB_ENGINE: sqlite
+          DJANGO_DEBUG: "True"
+        run: pytest --cov=apps --cov-report=term-missing
